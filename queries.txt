@@ -1,0 +1,6 @@
+cloud AND service
+user OR device
+NOT support
+streaming
+electric AND vehicle
+space OR satellite

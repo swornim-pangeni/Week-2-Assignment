@@ -1,0 +1,24 @@
+
+Query: 'cloud AND service'
+Results: ['amazon.txt']
+--------------------------------------------------
+
+Query: 'user OR device'
+Results: ['google.txt', 'microsoft.txt', 'netflix.txt']
+--------------------------------------------------
+
+Query: 'NOT support'
+Results: ['google.txt']
+--------------------------------------------------
+
+Query: 'streaming'
+Results: ['netflix.txt']
+--------------------------------------------------
+
+Query: 'electric AND vehicle'
+Results: ['tesla.txt']
+--------------------------------------------------
+
+Query: 'space OR satellite'
+Results: ['spacex.txt']
+--------------------------------------------------
